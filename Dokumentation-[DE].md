@@ -28,6 +28,9 @@
 
 
 ### Initialisierung (Database)
+`using DatabaseFactory;`  
+`using DbInterface.Models;`  
+  
 `var connectionData = new DbConnectionData();`  
 `DbFactory m_dbFactory new DbFactory(DbType.SQLite, connectionData);`
 
