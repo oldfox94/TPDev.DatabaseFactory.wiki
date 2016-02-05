@@ -1,10 +1,1 @@
-## TPDev.DatabaseFactory Documentation
-
-### Einleitung
-
-
-### Requirements
-* DatabaseFactory.dll
-* MySQL DLL's (Sind im Projekt oder im Download enthalten)
-* SQLite DLL's (Sind im Projekt oder im Download enthalten)
-
+# TPDev.DatabaseFactory
