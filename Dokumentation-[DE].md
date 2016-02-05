@@ -11,10 +11,13 @@
 ### Inhaltsverzeichniss
 + Installation
 + Initialisierung
-+ Funktionen:
+ + Database
+ + Logger
++ Funktionen
  + Insert
  + Update
  + Delete
  + Check
  + Get
  + Execute
++ Logger
