@@ -28,6 +28,7 @@
 
 
 ### Initialisierung (Database)
-
+`var connectionData = new DbConnectionData();`  
+`DbFactory m_dbFactory new DbFactory(DbType.SQLite, connectionData);`
 
 ### Initialisierung (Logger)
