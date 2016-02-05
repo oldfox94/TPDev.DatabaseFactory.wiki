@@ -8,3 +8,13 @@
 * MySQL DLL's (Sind im Projekt oder im Download enthalten)
 * SQLite DLL's (Sind im Projekt oder im Download enthalten)
 
+### Inhaltsverzeichniss
++ Installation
++ Initialisierung
++ Funktionen:
+ + Insert
+ + Update
+ + Delete
+ + Check
+ + Get
+ + Execute
