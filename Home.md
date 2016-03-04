@@ -14,5 +14,5 @@ Downloads und weitere Dokumentation wird folgen!
   
 ## Links
 * [Documentation](https://github.com/oldfox94/TPDev.DatabaseFactory/wiki/Documentation#tpdevdatabasefactory-documentation)
-* [Download DatabaseFactory.dll](http://tpdev.at/index.php/projekte/file/9-tpdev-databasefactory)
+* [Download Latest DatabaseFactory.dll](http://tpdev.at/index.php/projekte/file/11-databasefactory-v1-0-0-5)
 * [Offical Homepage](http:\\www.tpdev.at)
