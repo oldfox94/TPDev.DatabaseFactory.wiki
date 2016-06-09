@@ -1,4 +1,4 @@
-## TPDev.DatabaseFactory Documentation
+## TPDev.DatabaseFactory Dokumentation
 
 ### Einleitung
 
